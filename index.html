@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>محصولات آموزشی | آکادمی بلیغ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="catalog">
+    <header class="catalog-heading">
+      <h1>محصولات آموزشی</h1>
+      <p>دوره‌ها، کتاب‌ها و بسته‌های آموزشی آکادمی بلیغ</p>
+    </header>
+
+    <section class="toolbar" aria-label="فیلتر و مرتب‌سازی محصولات">
+      <div class="filters" role="group" aria-label="دسته‌بندی محصولات">
+        <button class="filter-btn is-active" data-filter="all">همه محصولات</button>
+        <button class="filter-btn" data-filter="course">دوره‌ها</button>
+        <button class="filter-btn" data-filter="book">کتاب‌ها و بسته‌ها</button>
+        <button class="filter-btn" data-filter="audio">فایل‌های صوتی</button>
+      </div>
+      <label class="sort-control">
+        <span class="sr-only">مرتب‌سازی</span>
+        <select id="sortProducts">
+          <option value="newest">جدیدترین</option>
+          <option value="low">ارزان‌ترین</option>
+          <option value="high">گران‌ترین</option>
+        </select>
+      </label>
+    </section>
+
+    <!-- برای افزودن محصول، یک product-card را کپی و اطلاعاتش را ویرایش کن. -->
+    <section class="products-grid" id="productsGrid" aria-label="فهرست محصولات">
+      <article class="product-card" data-category="audio" data-price="1500000" data-order="1">
+        <div class="product-image">
+          <img src="assets/audio-pack.webp" alt="مجموعه فایل‌های صوتی مکالمه عراقی" loading="lazy">
+          <span class="product-type">فایل صوتی</span>
+        </div>
+        <div class="product-info">
+          <h2>آموزش سریع مکالمه عراقی</h2>
+          <p>مجموعه فایل‌های صوتی مکالمه روزمره با لهجه عراقی</p>
+          <strong class="price">۱,۵۰۰,۰۰۰ تومان</strong>
+          <a class="details-link" href="product.html?id=audio">مشاهده جزئیات <span aria-hidden="true">‹</span></a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="course" data-price="2500000" data-order="2">
+        <div class="product-image">
+          <img src="assets/grammar-course.webp" alt="دوره جمله‌سازی و قواعد لهجه عراقی" loading="lazy">
+          <span class="product-type">دوره</span>
+        </div>
+        <div class="product-info">
+          <h2>دوره جمله‌سازی و قواعد</h2>
+          <p>آموزش اصول جمله‌سازی و قواعد زبان با لهجه عراقی</p>
+          <strong class="price">۲,۵۰۰,۰۰۰ تومان</strong>
+          <a class="details-link" href="product.html?id=grammar">مشاهده جزئیات <span aria-hidden="true">‹</span></a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="course" data-price="" data-order="3">
+        <div class="product-image">
+          <img src="assets/teacher-course.webp" alt="دوره تربیت مدرس لهجه عراقی" loading="lazy">
+          <span class="product-type">دوره</span>
+        </div>
+        <div class="product-info">
+          <h2>دوره تربیت مدرس لهجه عراقی</h2>
+          <p>دوره تخصصی تربیت مدرس لهجه عراقی</p>
+          <strong class="price">اطلاعات ثبت‌نام</strong>
+          <a class="details-link" href="product.html?id=teacher">مشاهده جزئیات <span aria-hidden="true">‹</span></a>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="book" data-price="654000" data-order="4">
+        <div class="product-image">
+          <img src="assets/holoobaykam.webp" alt="بسته آموزشی هله‌بیکم" loading="lazy">
+          <span class="product-type">کتاب و بسته</span>
+        </div>
+        <div class="product-info">
+          <h2>بسته آموزشی هله‌بیکم</h2>
+          <p>مجموعه کتاب‌ها و فایل‌های آموزشی لهجه عراقی</p>
+          <strong class="price">از ۶۵۴,۰۰۰ تومان</strong>
+          <a class="details-link" href="product.html?id=halabikom">مشاهده جزئیات <span aria-hidden="true">‹</span></a>
+        </div>
+      </article>
+    </section>
+
+    <p class="empty-state" id="emptyState" hidden>محصولی در این دسته‌بندی وجود ندارد.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

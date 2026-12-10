@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="معرفی جزئیات محصولات و آموزش‌های آکادمی بلیغ">
+  <title>جزئیات محصول | آکادمی بلیغ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+  <main class="detail-page" id="productDetail">
+    <a class="back-link" href="index.html"><span aria-hidden="true">→</span> بازگشت به محصولات</a>
+    <nav class="breadcrumbs" aria-label="مسیر صفحه">
+      <a href="index.html">محصولات</a><span aria-hidden="true">/</span><span id="breadcrumbTitle">جزئیات محصول</span>
+    </nav>
+
+    <section class="detail-hero" aria-labelledby="productTitle">
+      <div class="product-summary">
+        <span class="detail-type" id="productType">محصول آموزشی</span>
+        <h1 id="productTitle">عنوان محصول</h1>
+        <p class="product-lead" id="productLead"></p>
+
+        <div class="price-area" id="priceArea">
+          <span class="old-price" id="oldPrice" hidden></span>
+          <strong class="detail-price" id="productPrice"></strong>
+          <small class="price-note" id="priceNote" hidden></small>
+        </div>
+
+        <div class="variant-area" id="variantArea" hidden>
+          <label for="productVariant" id="variantLabel">انتخاب گزینه</label>
+          <select id="productVariant"></select>
+          <small id="variantNote"></small>
+        </div>
+
+        <a class="purchase-button" id="purchaseLink" href="#" target="_blank" rel="noopener">
+          ادامه خرید در سایت اصلی <span aria-hidden="true">←</span>
+        </a>
+        <p class="purchase-note">انتخاب نهایی، افزودن به سبد خرید و پرداخت در سایت اصلی آکادمی بلیغ انجام می‌شود.</p>
+      </div>
+
+      <figure class="product-visual">
+        <img id="productImage" src="assets/holoobaykam.webp" alt="تصویر محصول" fetchpriority="high">
+        <figcaption id="imageCaption"></figcaption>
+      </figure>
+    </section>
+
+    <section class="product-description" aria-labelledby="descriptionTitle">
+      <div class="section-title">
+        <span></span>
+        <div>
+          <h2 id="descriptionTitle">درباره این محصول</h2>
+          <p>اطلاعات و ویژگی‌های محصول</p>
+        </div>
+      </div>
+      <p class="description-copy" id="productDescription"></p>
+      <div class="feature-grid" id="featureGrid"></div>
+    </section>
+
+    <section class="contents-section" id="contentsSection" hidden>
+      <div class="section-title">
+        <span></span>
+        <div>
+          <h2 id="contentsTitle">محتوای محصول</h2>
+          <p>آنچه در این محصول دریافت می‌کنید</p>
+        </div>
+      </div>
+      <ul class="contents-list" id="contentsList"></ul>
+    </section>
+
+    <p class="detail-feedback" id="detailFeedback" role="status" hidden></p>
+  </main>
+
+  <script src="product.js"></script>
+</body>
+</html>
